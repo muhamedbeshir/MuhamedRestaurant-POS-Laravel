@@ -1,0 +1,98 @@
+{
+    "name": "muhamedbeshir/muhamedrestaurant-pos-laravel",
+    "type": "project",
+    "description": "Complete Restaurant POS System - Laravel 11 Native",
+    "keywords": ["laravel", "pos", "restaurant", "livewire", "filament"],
+    "require": {
+        "php": "^8.2",
+        "laravel/framework": "^11.0",
+        "laravel/sanctum": "^4.0",
+        "laravel/tinker": "^2.9",
+        "guzzlehttp/guzzle": "^7.8",
+        "symfony/http-client": "^7.1",
+        "mockery/mockery": "^1.6",
+        "fakerphp/faker": "^1.24",
+        "maatwebsite/laravel-notification": "^4.0",
+        "twilio/sdk": "^8.3",
+        "barryvdh/laravel-dompdf": "^2.0",
+        "intervention/image": "^3.7",
+        "livewire/livewire": "^3.5",
+        "filament/filament": "^4.0",
+        "spatie/laravel-permission": "^6.3",
+        "spatie/laravel-mediable": "^3.0",
+        "spatie/laravel-activitylog": "^4.0",
+        "spatie/laravel-backup": "^9.0"
+        "laravel/telescope": "^5.0"
+        "pusher/pusher-php-server": "^7.2"
+        "predis/predis": "^2.2"
+        "doctrine/dbal": "^4.0",
+        "laravel/telescope": "^5.0"
+    },
+    "require-dev": {
+        "barryvdh/laravel-debugbar": "^4.0",
+        "brianium/paratest": "^1.1"
+        "mockery/mockery": "^1.6",
+        "nunomaduro/collision": "^9.0",
+        "nunomaduro/byte-encoder": "^2.0",
+        "fakerphp/faker": "^1.24"
+        "phpunit/phpunit": "^11.0",
+        "filament/spy": "^2.2"
+        "squizlabs/phpstan-mockery": "^1.1"
+        "phpstan/extension-installer": "^1.3",
+        "phpstan/phpstan-deprecation-rules": "^1.1",
+        "phpstan/phpstan-phpunit": "^1.3",
+        "phpstan/phpstan-strict-rules": "^1.5",
+        "phpstan/phpstan-webmozart-strict-rules": "^2.2"
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "App\\\\": "app/"
+        }
+    },
+    "scripts": {
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-packages --ansi"
+        ],
+        "post-root-package-install": [
+            "@php -r \"@composer require laravel/pint\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ],
+        "post-autoload-dump": [
+            "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+            "@php artisan package:discover --ansi"
+        ],
+        "post-update-cmd": [
+            "@php artisan vendor:publish --tag=laravel-packages --ansi"
+        ],
+        "post-root-package-install": [
+            "@php -r \"@composer require laravel/pint\""
+        ],
+        "post-create-project-cmd": [
+            "@php artisan key:generate --ansi"
+        ]
+    },
+    "config": {
+        "optimize-autoloader": true,
+        "preferred-install": "dist",
+        "sort-packages": true,
+        "allow-plugins": true
+    },
+    "minimum-stability": "dev",
+    "prefer-stable": true,
+    "extra": {
+        "laravel": {
+            "dont-discover": []
+        }
+    },
+    "scripts-descriptions": {
+        "post-autoload-dump": "Illuminate\\Foundation\\ComposerScripts::postAutoloadDump",
+        "post-update-cmd": "Illuminate\\Foundation\\ComposerScripts\\postUpdateCmd",
+        "post-root-package-install": "Illuminate\\Foundation\\ComposerScripts\\postRootPackageInstall"
+    }
+}
